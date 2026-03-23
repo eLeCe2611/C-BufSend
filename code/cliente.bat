@@ -1,0 +1,1 @@
+gcc -o cliente echo_client.c

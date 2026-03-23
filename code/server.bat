@@ -1,0 +1,1 @@
+gcc -o server echo_server.c
